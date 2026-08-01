@@ -24,9 +24,9 @@ La palabra correcta debe contener entre **4 y 8 letras**.
 
 El programa realiza las siguientes acciones:
 
-- Solicita al usuario ingresar una palabra.
+- Solicita al usuario ingresar una palabra mediante un input.
 - Calcula la cantidad de letras mediante la función `len()`.
-- Evalúa la longitud de la palabra:
+- Evalúa la longitud de la palabra mediante el uso de los condicionales.
   - Si tiene entre 4 y 8 letras, muestra un mensaje indicando que la palabra es correcta.
   - Si tiene menos de 4 letras, indica cuántas letras hacen falta.
   - Si tiene más de 8 letras, indica cuántas letras sobran.
@@ -46,8 +46,8 @@ El programa valida que ninguna coordenada sea igual a cero, ya que los puntos ub
 
 El programa realiza las siguientes acciones:
 
-- Solicita al usuario ingresar los valores de X y Y.
-- Verifica que ninguna coordenada sea igual a cero.
+- Solicita al usuario ingresar los valores de X y Y mediante input.
+- Verifica que ninguna coordenada sea igual a cero mediante los condicionales y operadores lógicos.
 - Determina el cuadrante correspondiente:
 
 | Cuadrante | Coordenadas |
@@ -57,5 +57,7 @@ El programa realiza las siguientes acciones:
 | III | X negativa, Y negativa (-, -) |
 | IV | X positiva, Y negativa (+, -) |
 
+# Reflexiones.
+A lo largo de estos dos meses, he puesto en practica los nuevos conocimientos de Python y todo lo que rodea un programador como el GITHUB, entre otros. También que he aprendido mediante los desafios semanales, siendo pruebas que me ayuda a comprender mejor la programación en Python.
 
 ### Palabra correcta
