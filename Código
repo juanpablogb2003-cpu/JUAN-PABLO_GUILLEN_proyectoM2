@@ -1,0 +1,34 @@
+# Programa para identificar la longitud de una palabra
+
+# Se le solicita al usuario una palabra
+palabra = input("Ingresa una palabra: ")
+
+# El programa calcula la cantidad de letras, mediante la funcion len()
+longitud = len(palabra)
+
+# Luego el programa evalua la longitud de la palabra, mediante los condicionales
+if longitud >= 4 and longitud <= 8:
+    print("La palabra es correcta.")
+elif longitud < 4:
+    print(f"Hacen falta letras. Solo tiene {longitud} letras")
+else:
+    print(f"Sobran letras. Tiene {longitud} letras")
+
+# Programa para identificar el cuadrante de un punto
+
+# Se le solicita las coordenadas al usuario
+x = float(input("Ingrese X: "))
+y = float(input("Ingrese Y: "))
+
+# Y el programa verifica que ninguna coordenada sea 0, mediante los condicionales y operadores lógicos
+if x == 0 or y == 0:
+    print("El punto no pertenece a ningún cuadrante porque es el punto de origen.")
+elif x > 0 and y > 0:
+    print("El punto se encuentra en el cuadrante I")
+elif x < 0 and y > 0:
+    print("El punto se encuentra en el cuadrante II")
+elif x < 0 and y < 0:
+    print("El punto se encuentra en el cuadrante III")
+else:
+    print("El punto se encuentra en el cuadrante IV")
+
