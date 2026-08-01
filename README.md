@@ -59,5 +59,3 @@ El programa realiza las siguientes acciones:
 
 # Reflexiones.
 A lo largo de estos dos meses, he puesto en practica los nuevos conocimientos de Python y todo lo que rodea un programador como el GITHUB, entre otros. También que he aprendido mediante los desafios semanales, siendo pruebas que me ayuda a comprender mejor la programación en Python.
-
-### Palabra correcta
